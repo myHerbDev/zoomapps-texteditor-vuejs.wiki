@@ -1,10 +1,8 @@
-Below is a draft for a main Wiki page on GitHub that introduces and explains the core features, updates, and new technologies of the Zoom Developers platform. This content is designed to be engaging, clear, and thorough, offering developers an overview of the robust tools and resources available while outlining the vision for innovation within the Zoom ecosystem.
-
----
-
 # Zoom Developers Wiki
 
-Welcome to the Zoom Developers Wiki! This is your central hub for everything related to building, integrating, and innovating with Zoom’s powerful communication solutions. Whether you’re embedding video, scheduling meetings, or exploring real-time messaging, our platform is built to help you rapidly develop customized solutions that meet modern demands.
+Welcome to the Zoom Developers Wiki! This is your central hub for everything related to building, integrating, and innovating with [Zoom’s powerful communication solutions](https://zoom.us/developer). Whether you’re embedding video, scheduling meetings, or exploring real-time messaging, our platform is built to help you rapidly develop customized solutions that meet modern demands.
+
+Explore our [API Documentation](https://marketplace.zoom.us/docs/guides) for detailed guidance, learn about our [SDKs](https://marketplace.zoom.us/docs/sdk/native-sdks) to enhance your applications, and dive into the [Zoom App Marketplace](https://marketplace.zoom.us/) to discover integrations and tools that expand Zoom’s capabilities.
 
 ## Overview
 
